@@ -16,6 +16,10 @@ a React stateless component. It can have the state, but **the application state 
 ### Stores
 Stores hold and change the data. Stores are similar to models in the MVC pattern. Once a store receives an action, it will use it as instructions to modify state and update the view.
 
+Once data is changed, the store will emit an
+event and notify any views that have subscribed to the store that their data has
+changed.
+
 ### Actions
 An action provides the instructions and data required to make a change.
 
